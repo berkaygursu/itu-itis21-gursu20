@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/profile-banner.png" alt="Berkay Gürsu — Software Developer and Computer Engineer | Backend Development and Software Architecture" width="100%" />
+  <img src="./assets/profile-banner.png" alt="Berkay Gürsu — Computer Engineer | Backend Development" width="100%" />
 </p>
 
 <p align="center">
